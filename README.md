@@ -18,6 +18,25 @@ and document work that others can understand and evaluate.
 
 ---
 
+## Start with the live learning sites
+
+**New: [Technology Fluency — all 30 topics](https://jdmc-services.github.io/technology-fluency-30-days/)**
+
+A self-paced pathway from provider connectivity and networking through cybersecurity, operations and practical AI. Each topic includes an explanation, conceptual diagram, synthetic exercise, supporting technologies, vendor references and career-evidence guidance.
+
+| I want to… | Open this experience |
+|---|---|
+| Learn a technology area and practice it | [Technology Fluency: 30 Essential Topics](https://jdmc-services.github.io/technology-fluency-30-days/) |
+| See the provider-to-premises-to-SOC walkthrough | [Open Technology guided demo](https://jdmc-services.github.io/open-technology-learning-lab/demo/) |
+| Apply concepts to a fictional business | [BrewByte Learning Portal](https://jdmc-services.github.io/brewbyte-risk-management-lab/) |
+| Present my own learning to employers | [Build your GitHub portfolio](https://jdmc-services.github.io/technology-fluency-30-days/guides/portfolio.html) |
+
+**First visit:** choose one topic, complete its scoped exercise, record your actual results and limitations, then use the portfolio guide to explain your own contribution. Optional technical labs may require separate tools.
+
+The website links above open the learner experience. Repository links below open source files, planning documents and version history. The sites do not share learner accounts or synchronized progress. All practice examples are fictional.
+
+---
+
 ## 🧭 Choose Your Starting Point
 
 | Your goal | Where to begin |
@@ -65,7 +84,7 @@ Resources for students, career changers, educators, and working professionals.
 |---|---|
 | [Open Technology Learning Lab](https://github.com/jdmc-services/open-technology-learning-lab) | Foundational technology concepts and practical learning activities |
 | [BrewByte Risk Management Lab](https://github.com/jdmc-services/brewbyte-risk-management-lab) | Identify, analyze, and treat cybersecurity risk in a fictional business |
-| [Technology Fluency: 30 Days](https://github.com/jdmc-services/technology-fluency-30-days) | Understand, explain, and apply core technology concepts |
+| [Technology Fluency: 30 Essential Topics](https://github.com/jdmc-services/technology-fluency-30-days) | Understand, explain, and apply core technology concepts |
 
 ### A Practical Learning Cycle
 
